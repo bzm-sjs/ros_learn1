@@ -1,0 +1,6 @@
+/home/bzm/桌面/chapt2/CMakeFiles/ros2_cpp_node.dir
+/home/bzm/桌面/chapt2/CMakeFiles/uninstall.dir
+/home/bzm/桌面/chapt2/CMakeFiles/ros2_cpp_uninstall.dir
+/home/bzm/桌面/chapt2/CMakeFiles/test.dir
+/home/bzm/桌面/chapt2/CMakeFiles/edit_cache.dir
+/home/bzm/桌面/chapt2/CMakeFiles/rebuild_cache.dir
